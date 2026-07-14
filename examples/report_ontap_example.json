@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-07-14T12:00:00Z",
+  "platform": "ontap",
+  "ontap": {
+    "encryption": {
+      "available": true,
+      "volumes": [
+        {"name": "vol1", "encrypted": true},
+        {"name": "vol2", "encrypted": false}
+      ]
+    },
+    "snapshot_policy": {
+      "available": true,
+      "policies": [
+        {"name": "daily", "schedule": "hourly"},
+        {"name": "weekly", "schedule": "daily"}
+      ]
+    },
+    "accounts": {
+      "available": true,
+      "users": [
+        {"name": "admin", "last_login": "2026-07-01T08:12:00Z"},
+        {"name": "backup", "last_login": null}
+      ]
+    },
+    "smb_signing": {
+      "available": true,
+      "settings": {"server_signing": true}
+    },
+    "nfs": {
+      "available": true,
+      "settings": {"security": "sys,krb5"}
+    },
+    "audit": {
+      "available": true,
+      "audit": {"enabled": true, "destination": "/var/log/ontap/audit.log"}
+    }
+  }
+}

@@ -1,0 +1,32 @@
+# Virtual environments
+venv/
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Pytest cache
+.pytest_cache/
+
+# Distribution/build
+dist/
+build/
+*.egg-info/
+
+# Logs and reports
+reports/
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
